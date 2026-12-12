@@ -1,0 +1,5 @@
+opencv-python
+rapidocr_onnxruntime
+insightface
+#python -m pip uninstall -y onnxruntime
+#python -m pip install onnxruntime-gpu
